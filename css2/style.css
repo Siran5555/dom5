@@ -1,0 +1,60 @@
+#table_box {
+ height: 190px;
+ width: 400px;
+ border-radius: 10px 10px 2px 2px green
+}
+#table_box .tr_green{
+    color:white; text-align: center;
+    background-color: #019879;
+   
+     }
+
+#table_box .td2 {
+    color: #019879;
+}
+*{
+    box-sizing: border-box;
+}
+#table_box .tr2{
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.288);
+}#table_box .tr_line{
+    text-align: center;
+}
+
+
+
+
+
+
+.div1 { 
+    background-color: #5AB9B9;
+    width: 900px;
+    height: 450px;
+    padding: 70px 90px; 
+}
+#box1 {
+    width: 700px;
+    background-color: #2C3844;
+    
+}
+ 
+
+#box1 .black{
+    background-color: #242e38;
+}
+#box1 .input { 
+    border-radius:7px 7px 7px 7px;
+    color: white;
+    width: 50px;
+    background-color:#5AB9B9;
+}
+td:last-child{
+    text-align: center;
+}
+#box1 .td_white{
+    color: white;
+}
+
+
+

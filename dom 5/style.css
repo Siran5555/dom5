@@ -1,0 +1,50 @@
+input{
+        width:120px;
+        height:40px;
+        font-size:26px;
+        background:pink;
+    }
+
+    button{
+        width:30px;
+        height:45px;
+        font-size:20px;
+    }
+
+
+
+
+
+
+
+     #traffic{
+    width:100px;
+    padding:20px;
+    background:black;
+    border-radius:20px;
+}
+
+.light{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:gray;
+    margin:10px auto;
+}
+
+
+
+
+
+
+
+#clock{
+            width:250px;
+            height:70px;
+            border:2px solid black;
+            text-align:center;
+            line-height:70px;
+            font-size:35px;
+            margin:100px auto;
+            border-radius: 50px;
+        }

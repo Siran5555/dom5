@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+}
+.zolix span {
+    color: orange;
+}
+#navigator .li_home {
+    color: orange;
+}
+#navigator .div_ul{
+    display: inline-block;
+   
+}
+.zolix{
+    padding-left: 50px;
+}
+
+
+ul>li {
+    display: inline-block;
+    margin-right: 15px;
+    
+}
+#navigator .div_h2{
+    display: inline-block;
+    margin: auto;
+  padding-right: 170px;
+}
+
+#navigator {
+    width: 90%;
+    height: 750px;
+    margin: auto;
+    border: solid;
+}  
+
+    
+#navigator.zolix{
+    display: inline-block;
+    margin: auto;
+}
+
+
+.div_img {
+    background-image: url("./koshki.jpg");
+    width: 1000px;
+    height: 450px;
+    background-repeat: no-repeat;
+    margin: auto;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 60px;
+}
+.h1{
+    color: white;
+}
+.h1 span {
+    color: orange;
+}
+.p1 {
+    color: white;
+}
+.button1{
+    color: white;
+    background-color: transparent;
+}
+.button2 {
+    color: white;
+    background-color: orange;
+}
+.div_parent{
+    text-align: center;
+}
+.div1{
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+}
+.div2 {
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+}
+.div3 {
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+}

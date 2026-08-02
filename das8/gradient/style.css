@@ -1,0 +1,141 @@
+#green {
+    width: 1100px;
+    
+    
+}
+.navigator {
+    background:#16A086 ;
+    width: 1100px;
+    height: 150px;
+  
+}
+ul>li {
+    display: inline-block;
+    color: white;
+}
+.ul_li {
+    position: relative;
+    list-style: none;
+    border: 1px solid #1BBB9D;
+    background: #1BBB9D;
+    padding-left: 20px;
+    width: 60%;
+    padding: 15px 20px;
+    word-spacing: 13px;
+    
+}
+.h1{
+    padding-left: 90px;
+    color: white;
+}
+h1:before{
+    content:"\f013";
+    font-family: fontawesome;
+    padding-right: 20px;
+}
+.h2{
+    color: bold;
+   text-align: center;
+}
+.div_main{
+    background:#F3F3F3;
+    margin-top: 0;
+}.div_main span{
+    color: #16A086;
+}
+h3{
+    color: bold;
+}
+
+.p{
+    text-align: center;
+}
+.div1{
+    width: 280px;
+    height: 270px;
+    display: inline-block;
+}
+.div2{
+    width: 280px;
+    height: 270px;
+    display: inline-block;
+}
+.div3{
+    width: 280px;
+    height: 270px;
+    display: inline-block;
+}
+form{
+    border: solid 1px #17A084 ;
+    background: #17A084;
+    color: white;
+    width: 45%;
+    height: 25px;
+   padding: 18px 18px;
+   text-align: center;
+}
+.div_mother{
+    padding-top: 40px;
+    text-align: center;
+}
+.div4{
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    background-image: linear-gradient(blue, #25CBD9);
+}
+.div5{
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    background-image:linear-gradient(#25CBD9,blue);
+}
+.div6{
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    background-image:linear-gradient(rgba(0, 0, 255, 0.479),#25cad96c);
+}
+.div7{
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    background-image: radial-gradient(rgba(0, 0, 255, 0.486),#25cad998)
+}
+
+
+
+
+
+
+
+.image{
+    width: 700px;
+    height: 450px;
+    background-image: url(./girl.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: radial-gradient(rgba(97,53,52) 0%,transparent 50%,rgba(96,43,56) 90%),
+}
+.container {
+  margin-left: 100px;  
+}
+.spotify{
+    text-align: center;
+    padding-top: 60px;
+    color: blue;
+}
+.home{
+    text-align: center;
+    color: blue;
+}
+.paragraph{
+    text-align: center;
+    color: blue;
+}
+.forum{
+    width: 70px;
+    height: 50px;
+    color: white;
+    padding-rigt: 50%;
+}

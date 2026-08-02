@@ -1,0 +1,73 @@
+ #h1id {
+    color: orange;
+    text-decoration-style: double;
+}
+.h3_red {
+    color: brown;
+}
+.li_blue {
+    color: #006262;
+}
+.p1 {
+    text-align: center;
+}
+#h1id .p1 span {
+    color: black ;
+}
+.div1 {
+    border: solid
+}
+
+
+
+
+#div2 {
+    border: ridge 10px;
+    width: 370px;
+    height: 470px;
+    background-color: #EDFFFF;
+}
+#div2 .h3_warning {
+    font-size: 25px;
+    color: red;
+}
+#div2 .li_red {
+    color: red;
+    font-size: 20px; 
+    
+}
+#div2 .p_text {
+    text-decoration: lighter;
+}
+
+
+
+
+
+@font-face {
+    src: url(./font\ family1.ttf)
+    font-family: "font1"
+}
+#div3 {
+    border: solid;color: rgb(141, 99, 69) ;
+    width: 500px;
+}
+#div3 .img_fox {
+    border: solid; color:orange;
+    height: 170px;
+    width: 200px;
+}
+#div3 .text_yellow {
+    background-color: yellow; 
+    font-family: font1;
+    border: dashed;  color: orange;
+    text-decoration: underline; 
+    width: 220px;
+}
+
+#div3 .h2_fox {
+    color: black;
+}
+#div3 .text_yellow span {
+    color: bold;
+}

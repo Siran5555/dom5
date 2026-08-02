@@ -1,0 +1,80 @@
+// var a = +prompt();
+// switch(a) {
+//     case 0:
+//     case 1:
+//     case 11:
+//         console.log("Dzmer")
+//         break;
+//     case 2:
+//     case 3:
+//     case 4:
+//         console.log("Garun")
+//         break;
+//     case 5:
+//     case 6:
+//     case 7:
+//         console.log("Amar")  
+//         break;
+//     case 8:
+//     case 9:
+//     case 10:
+//         console.log("Ashun")
+//         break;
+
+// }
+
+
+
+
+
+// var a = +prompt();
+// switch(a) {
+//     case 4:
+//         console.log(a+"drakan e")
+//         break;
+// }
+
+
+
+// var e = prompt("Mutqagreq tiv");
+// if (a % 6 == 0) {
+//     alert("Zuyg tiv e");
+// } else {
+//     alert("Kent tiv e");
+// }
+
+
+
+
+
+
+// var a = prompt("Nermucir apranq@");
+// switch(a) {
+//     case "macun":
+//         console.log("macun@ arje  200 dram");
+//         break;
+//     case "hac":
+//         console.log("hac@ arji 150 dram");
+//         break;
+//     case "panir":
+//         console.log("panir@ arji 450 dram");
+//         break; default:
+//         console.log("ayd apranq@ chka");
+// }
+
+
+
+// var a = + prompt("Mutqagrir arajin bacasakan tiv@"));
+// var a = + prompt("Mutqagrir erkrord bacasakan tiv@"));
+// console.log (Math.abs( a + b ));
+
+
+
+console.log(Math.random()*(10-100)-10)
+
+
+
+
+
+
+

@@ -1,0 +1,170 @@
+1.
+* {
+    box-sizing: border-box;
+}
+#compact {
+    width: 900px;
+    height: 550px;
+    border: 2px solid #FF6347;
+    background: #FF6347;
+   
+    
+}
+.h1_div {
+    padding-left : 90px;
+    color: white;
+    font-size: 27px;
+}
+.login {
+    text-decoration: underline #FF6347;
+}
+
+.div_main {
+padding-left: 43px;
+margin-left: 50px;
+background: white;
+width: 250px;
+height: 320px;
+border-radius: 6px;
+padding-top: 20px;
+display: inline-block;
+ position: relative;
+}
+#compact .image {
+    background-image: url(./fitness.png);
+    display: inline-block;
+    background-position: center;
+    width: 250px;
+    height: 320px;
+    margin-left: -4px;
+}
+
+.form {
+    background: #FF6347;
+    color: white;
+    width: 180px;
+    height: 30px;
+    border-radius: 4px;
+    border: 2px #FF6347;
+}
+
+2.
+
+
+
+.div2 {
+    width:500px;
+    height: 350px;
+    background: #E2C9A0;
+}
+ul>li {
+    display: inline-block;
+}
+.ul2 {
+    position: absolute;
+    list-style: none;
+    padding: 0;
+    display: none;
+   }
+.portfolio:hover .ul2 {
+    display: initial;
+   
+}
+.portfolio {
+    position: relative;
+    
+    top: 18px;
+}
+.li1 {
+    
+    background: white;
+    border: 1px solid;
+}
+.portfolio {
+    border: 1px solid;
+    background :#555555 ;
+    color: white;
+}
+.ul1 {
+    padding-top: 18px;
+}
+.ul2>li {
+    border: 1px solid;
+    background: #555555;
+}   
+
+3.
+
+#blue {
+    background: #5D6D7E ;
+    width: 600px;
+    height: 400px;
+}
+.ul_white>li {
+    color: white;
+    }
+    ul>li {
+     display: inline-block;
+    }
+    .html {
+        color: white;
+        margin-top: 200px;
+        text-align: center;
+        font-size: 50px ;
+        letter-spacing: 6px;
+    }
+    .ul5 {
+      position: absolute;
+      list-style: none;
+      display: none;
+      padding: 0;
+      left: 0;
+      top: 18px;
+    }
+    .ul_white {
+        padding-top: 18px;
+    }
+    .li_services:hover .ul5{
+        display: initial;
+    }
+    .li6 {
+        border: 2px solid white;
+        padding: 12px;
+    }
+    .li_services {
+        position: relative;
+        top: 18px;
+    }
+
+
+
+ 
+
+#complect {
+    width: 600px;
+    height: 400px;
+    background: #8FA0B0 ;
+}  
+.ul>li {
+    display: inline-block;
+} 
+.li_parent {
+    position: absolute;
+    list-style: none;
+    padding: 0;
+    }
+.mother2>li {
+    display: inline-block;
+    display: none;
+    padding: 0;
+}
+
+.mothere1 {
+    position: relative;
+}
+.li_parent:hover .mother1{
+    display: initial;
+}
+.ul_parent {
+    padding-top: 30px;
+}
